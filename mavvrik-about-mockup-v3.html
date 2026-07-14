@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Mavvrik | AI & Hybrid Cost Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --brand-primary:#0B455D;
+  --brand-accent:#E3522A;
+  --brand-link:#001D44;
+  --brand-text:#001D44;
+  --brand-text-subtle:#4a6472;
+  --brand-bg:#FFFFFF;
+  --brand-page-bg:#F5F8FA;
+  --font-heading:'Figtree',sans-serif;
+  --font-body:'Figtree',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);color:var(--brand-text);background:var(--brand-bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:var(--brand-accent);color:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+a{color:inherit;text-decoration:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(11,69,93,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{font-weight:900;font-size:24px;color:var(--brand-primary);letter-spacing:-.5px}
+.logo span{color:var(--brand-accent)}
+.nav-links{display:flex;gap:32px;font-weight:500;font-size:15px;color:var(--brand-text-subtle)}
+.nav-links a:hover{color:var(--brand-primary)}
+.btn{display:inline-block;font-weight:600;font-size:15px;padding:12px 24px;border-radius:8px;transition:.2s;cursor:pointer}
+.btn-primary{background:var(--brand-accent);color:#fff}
+.btn-primary:hover{background:#c8431f;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--brand-primary);border:1.5px solid rgba(11,69,93,.2)}
+.btn-ghost:hover{border-color:var(--brand-primary)}
+
+/* hero */
+.hero{position:relative;padding:110px 0 64px;overflow:hidden;background:
+  radial-gradient(ellipse 80% 60% at 75% 10%,rgba(227,82,42,.07),transparent 60%),
+  radial-gradient(ellipse 70% 70% at 10% 90%,rgba(11,69,93,.06),transparent 60%),
+  var(--brand-bg)}
+.hero-grid{position:absolute;inset:0;background-image:radial-gradient(rgba(11,69,93,.06) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(to bottom,transparent,#000 40%,transparent);opacity:.7}
+.hero .wrap{position:relative;text-align:center}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:var(--brand-accent);margin-bottom:24px}
+.hero h1{font-family:var(--font-heading);font-weight:800;font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-2px;max-width:900px;margin:0 auto;color:var(--brand-primary)}
+.hero h1 em{font-style:normal;color:var(--brand-accent)}
+.hero p{font-size:20px;color:var(--brand-text-subtle);max-width:640px;margin:28px auto 40px;line-height:1.55}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+/* team photo band */
+.teamband{width:100%;max-width:1400px;margin:0 auto;padding:0 32px}
+.teamband-inner{position:relative;border-radius:18px;overflow:hidden;height:340px;background:linear-gradient(120deg,var(--brand-primary),#0d5673 55%,#116080);display:flex;align-items:center;justify-content:center;box-shadow:0 40px 90px -35px rgba(11,69,93,.55)}
+.teamband-inner::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px);background-size:26px 26px;opacity:.5}
+.teamband-ph{position:relative;text-align:center;color:rgba(255,255,255,.9);z-index:2}
+.teamband-ph .ic{font-size:44px}
+.teamband-ph .t{font-weight:700;font-size:19px;margin-top:12px}
+.teamband-ph .s{font-size:14px;color:rgba(255,255,255,.6);margin-top:6px}
+
+/* proof bar */
+.proof{background:var(--brand-primary);color:#fff;padding:56px 0}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
+.stat .num{font-size:clamp(34px,4vw,48px);font-weight:800;letter-spacing:-1.5px;color:#fff;line-height:1}
+.stat .num span{color:var(--brand-accent)}
+.stat .lbl{font-size:15px;color:rgba(255,255,255,.7);margin-top:10px;font-weight:500}
+
+/* section base */
+.section{padding:96px 0}
+.section-head{max-width:720px;margin-bottom:56px}
+.section-head .eyebrow{margin-bottom:16px}
+.section-head h2{font-family:var(--font-heading);font-weight:800;font-size:clamp(30px,4vw,44px);letter-spacing:-1px;color:var(--brand-primary);line-height:1.08}
+.section-head p{font-size:18px;color:var(--brand-text-subtle);margin-top:18px}
+
+/* story */
+.story{background:var(--brand-page-bg)}
+.story-body{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.story-body p{font-size:18px;color:var(--brand-text-subtle);margin-bottom:20px}
+.story-body p strong{color:var(--brand-primary);font-weight:700}
+.story-card{background:var(--brand-bg);border:1px solid rgba(11,69,93,.1);border-radius:16px;padding:40px;box-shadow:0 20px 50px -20px rgba(11,69,93,.2)}
+.story-card .q{font-size:22px;font-weight:600;color:var(--brand-primary);line-height:1.4;font-style:italic}
+.story-card .badges{display:flex;gap:16px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(11,69,93,.1);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(11,69,93,.06);border-radius:100px;padding:8px 16px;font-size:13px;font-weight:600;color:var(--brand-primary)}
+.pill::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--brand-accent)}
+
+/* timeline */
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:24px}
+.tl::before{content:'';position:absolute;top:22px;left:0;right:0;height:2px;background:linear-gradient(to right,rgba(11,69,93,.15),var(--brand-accent),rgba(11,69,93,.15))}
+.tl-item{position:relative}
+.tl-dot{width:16px;height:16px;border-radius:50%;background:var(--brand-accent);border:4px solid var(--brand-bg);box-shadow:0 0 0 2px var(--brand-accent);position:relative;z-index:2;margin-bottom:24px}
+.tl-yr{font-weight:800;font-size:22px;color:var(--brand-primary);letter-spacing:-.5px}
+.tl-item p{font-size:15px;color:var(--brand-text-subtle);margin-top:8px}
+
+/* values */
+.values{background:var(--brand-page-bg)}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.vcard{background:var(--brand-bg);border:1px solid rgba(11,69,93,.1);border-radius:14px;padding:32px;transition:.25s}
+.vcard:hover{transform:translateY(-4px);border-color:var(--brand-accent);box-shadow:0 24px 50px -24px rgba(11,69,93,.3)}
+.vcard .vnum{font-size:14px;font-weight:700;color:var(--brand-accent);letter-spacing:1px}
+.vcard h3{font-size:20px;font-weight:700;color:var(--brand-primary);margin:14px 0 10px}
+.vcard p{font-size:15px;color:var(--brand-text-subtle)}
+
+/* team */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tcard{border-radius:16px;overflow:hidden;background:var(--brand-page-bg);border:1px solid rgba(11,69,93,.08);transition:.25s}
+.tcard:hover{transform:translateY(-4px);box-shadow:0 24px 50px -24px rgba(11,69,93,.3)}
+.tphoto{height:220px;background:linear-gradient(135deg,var(--brand-primary),#0d5673);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.9);font-size:48px;font-weight:800}
+.tinfo{padding:24px}
+.tinfo h3{font-size:19px;font-weight:700;color:var(--brand-primary);display:flex;align-items:center;gap:8px}
+.tinfo .role{font-size:14px;color:var(--brand-text-subtle);margin-top:4px}
+.li{width:18px;height:18px;background:var(--brand-accent);border-radius:4px;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:800}
+
+/* investors */
+.investors{background:var(--brand-primary);color:#fff}
+.investors .section-head h2{color:#fff}
+.investors .section-head p{color:rgba(255,255,255,.7)}
+.investors .eyebrow{color:#ff8a63}
+.inv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.inv{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:12px;height:96px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;color:rgba(255,255,255,.85);transition:.2s}
+.inv:hover{background:rgba(255,255,255,.14)}
+
+/* final cta */
+.fcta{padding:110px 0;text-align:center;background:
+  radial-gradient(ellipse 60% 80% at 50% 0%,rgba(227,82,42,.08),transparent 60%),var(--brand-bg)}
+.fcta h2{font-family:var(--font-heading);font-weight:800;font-size:clamp(32px,4.5vw,52px);letter-spacing:-1.5px;color:var(--brand-primary);max-width:760px;margin:0 auto}
+.fcta p{font-size:19px;color:var(--brand-text-subtle);max-width:600px;margin:22px auto 40px}
+.fcta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* footer note */
+.foot{background:var(--brand-primary);color:rgba(255,255,255,.6);padding:32px 0;font-size:14px;text-align:center}
+
+.reveal{opacity:0;transform:translateY(24px);transition:.7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .nav-links{display:none}
+  .proof-grid,.tl,.vgrid,.tgrid,.inv-grid{grid-template-columns:repeat(2,1fr)}
+  .tl::before{display:none}
+  .story-body{grid-template-columns:1fr;gap:36px}
+}
+@media(max-width:560px){.proof-grid,.vgrid,.tgrid{grid-template-columns:1fr}}
+</style>
+<script type='text/javascript' src='https://app.juma.ai/DcAruZVACPnB85o143gvz3JYzdt6T29vYa9h0Pyfhcn2I8BhEkTcVLd5rjNiRNz8aPgbLKSRaio_DJX_FppRUDsF3fi6dGqHQXZuVwRtEF-aoSzsWMuw-QoJ3_pkZbZn0cLTjYumjQKq34HIrZORHJqAPUNsHl-zvkbmBnhgHT4eO1k1AVsXbnmQns66izLnT-9tZuoVkAt423WqrrQyr6UYViFH6jaaroF3Iv79VSc2Nrr4NLouTmnoPZKU89rYqBtOzIf5UGIJ3oQV6jT1mt-QX64QNYK4JyJlveZRlMbRFIgUP_ytaK_Wm-6sO8zfADcmmjreg_ZbSaSalFL9_BSf0wm-pdyOzhAKGW6GcAHfVm5qqmZigXAJR9E7hPL8mEs41VzsjgqEmBAPEuXK9CInyew3Y-C9kUrF5SFF_9Qk3CEuWBcYGgKMoMX3_Q0Go_uZC0m7gHodx8EzfyUwGkZiNqgG7GeJ-6sDbtzL5NFBWO-MVQP1_E1PpqYaiU1TdruXhEC7OEIfqVpzYfRxKe9YfLQ4hG5uLbEDWuCxNUJuLjwAGmtCOI4JIm2LyW8WKhadQi-6yX2ZvA'></script></head>
+<body>
+
+<nav class="nav"><div class="wrap">
+  <div class="logo">MAVV<span>RIK</span></div>
+  <div class="nav-links">
+    <a href="#">Why Mavvrik?</a><a href="#">Platform</a><a href="#">Partners</a><a href="#">Resources</a><a href="#">About</a>
+  </div>
+  <a class="btn btn-primary" href="#">Get a Demo</a>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="wrap">
+    <span class="eyebrow">About Mavvrik</span>
+    <h1>AI broke the old playbook for managing tech costs. <em>So we built a new one.</em></h1>
+    <p>GPU bills, token consumption, and hybrid-cloud sprawl generate costs traditional FinOps tools were never built to see. Mavvrik gives finance and engineering real-time control, financial clarity, and the confidence to act before costs spiral.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#">Get a Demo</a>
+      <a class="btn btn-ghost" href="#">Join the Team</a>
+    </div>
+  </div>
+</header>
+
+<!-- TEAM PHOTO BAND -->
+<section class="teamband"><div class="teamband-inner">
+  <div class="teamband-ph">
+    <div class="ic">📷</div>
+    <div class="t">Wide team photo goes here</div>
+    <div class="s">Supply a real group / offsite shot (approx. 2360&times;560, full-bleed)</div>
+  </div>
+</div></section>
+
+<!-- PROOF BAR -->
+<section class="proof"><div class="wrap"><div class="proof-grid">
+  <div class="stat"><div class="num">$100M<span>+</span></div><div class="lbl">Cloud & AI spend under management</div></div>
+  <div class="stat"><div class="num">30<span>%</span></div><div class="lbl">Average cost reduction identified</div></div>
+  <div class="stat"><div class="num">7</div><div class="lbl">Leading investors backing us</div></div>
+  <div class="stat"><div class="num">SOC 2</div><div class="lbl">Type II · FinOps Foundation member</div></div>
+</div></div></section>
+
+<!-- STORY -->
+<section class="section story"><div class="wrap">
+  <div class="section-head reveal">
+    <span class="eyebrow">Our Story</span>
+    <h2>We're bringing financial control to the chaos of AI.</h2>
+  </div>
+  <div class="story-body">
+    <div class="reveal">
+      <p>Mavvrik was founded on a simple observation: <strong>the era of AI has broken the old playbook for managing technology costs.</strong> GPU bills, token consumption, hybrid-cloud sprawl, and Kubernetes clusters generate costs that traditional FinOps tools were never built to see — let alone govern.</p>
+      <p>Finance teams were flying blind. Engineering teams had no line of sight to the dollar impact of their decisions. And leadership was left reconciling the gap after the money was already spent.</p>
+      <p>So we built the cost management platform for AI and hybrid infrastructure — one that delivers <strong>real-time visibility, accurate chargeback, and forward-looking forecasting</strong> across every environment, from the cloud to the data center to the GPU.</p>
+      <p>Today, Mavvrik gives finance and engineering a shared source of truth — so organizations can invest boldly in AI without letting costs outpace value.</p>
+    </div>
+    <div class="story-card reveal">
+      <div class="q">"Invest in AI boldly — without letting costs outpace the value it creates."</div>
+      <div class="badges">
+        <span class="pill">SOC 2 Type II</span>
+        <span class="pill">FinOps Foundation Member</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- TIMELINE -->
+<section class="section"><div class="wrap">
+  <div class="section-head reveal">
+    <span class="eyebrow">The Journey</span>
+    <h2>Built for the new economics of AI.</h2>
+    <p>From a bold idea to the cost management platform trusted to govern AI and hybrid infrastructure spend.</p>
+  </div>
+  <div class="tl">
+    <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-yr">2023</div><p>Founded by cloud-cost and enterprise-software veterans who saw AI breaking traditional FinOps.</p></div>
+    <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-yr">2024</div><p>Platform launch across cloud, hybrid, and GPU environments — backed by 7 leading investors.</p></div>
+    <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-yr">2025</div><p>SOC 2 Type II certified. FinOps Foundation member. Released the State of AI Cost Governance report.</p></div>
+    <div class="tl-item reveal"><div class="tl-dot"></div><div class="tl-yr">2026</div><p>Scaling cost-to-outcome intelligence so teams can tie every AI dollar to business value.</p></div>
+  </div>
+</div></section>
+
+<!-- VALUES -->
+<section class="section values"><div class="wrap">
+  <div class="section-head reveal">
+    <span class="eyebrow">Our Values</span>
+    <h2>What we believe.</h2>
+    <p>Our customers are mavericks — navigating the new world of AI, thinking forward, and challenging the status quo. So are we.</p>
+  </div>
+  <div class="vgrid">
+    <div class="vcard reveal"><div class="vnum">01</div><h3>Build for the Brave</h3><p>Our customers are mavericks, navigating the new world of AI, thinking forward, and challenging the status quo.</p></div>
+    <div class="vcard reveal"><div class="vnum">02</div><h3>Culture of Teamwork</h3><p>We collaborate across teams, customers, and partners, sharing knowledge and building trust to achieve more together.</p></div>
+    <div class="vcard reveal"><div class="vnum">03</div><h3>Run to Trouble</h3><p>We embrace challenges, take ownership, and solve problems head-on.</p></div>
+    <div class="vcard reveal"><div class="vnum">04</div><h3>Listen. Think. Respond.</h3><p>Our best innovations come from deeply understanding customer needs and turning insight into action.</p></div>
+    <div class="vcard reveal"><div class="vnum">05</div><h3>Put Customers at the Center</h3><p>We obsess over understanding our customers' and partners' needs and aligning with them to deliver measurable impact.</p></div>
+    <div class="vcard reveal"><div class="vnum">06</div><h3>Act with Integrity</h3><p>We act always in good faith, honestly, and with ethical behavior in everything we do.</p></div>
+  </div>
+</div></section>
+
+<!-- TEAM -->
+<section class="section"><div class="wrap">
+  <div class="section-head reveal">
+    <span class="eyebrow">Leadership Team</span>
+    <h2>The people building Mavvrik.</h2>
+  </div>
+  <div class="tgrid">
+    <div class="tcard reveal"><div class="tphoto">SG</div><div class="tinfo"><h3>Sundeep Goel <a class="li" href="#">in</a></h3><div class="role">CEO & Co-Founder</div></div></div>
+    <div class="tcard reveal"><div class="tphoto">MS</div><div class="tinfo"><h3>M S Siddiqui <a class="li" href="#">in</a></h3><div class="role">CTO & Co-Founder</div></div></div>
+    <div class="tcard reveal"><div class="tphoto">DS</div><div class="tinfo"><h3>Darmawan Suwirya <a class="li" href="#">in</a></h3><div class="role">VP Engineering & Co-Founder</div></div></div>
+    <div class="tcard reveal"><div class="tphoto">NP</div><div class="tinfo"><h3>Nicole Pennington <a class="li" href="#">in</a></h3><div class="role">VP of Customer Success</div></div></div>
+    <div class="tcard reveal"><div class="tphoto">PF</div><div class="tinfo"><h3>Paul Franz <a class="li" href="#">in</a></h3><div class="role">VP of Sales</div></div></div>
+    <div class="tcard reveal"><div class="tphoto">LT</div><div class="tinfo"><h3>Lindsey Tishgart <a class="li" href="#">in</a></h3><div class="role">VP of Marketing</div></div></div>
+  </div>
+</div></section>
+
+<!-- INVESTORS -->
+<section class="section investors"><div class="wrap">
+  <div class="section-head reveal">
+    <span class="eyebrow">Our Investors</span>
+    <h2>Backed by top investors.</h2>
+    <p>Fueling the next generation of enterprise financial control.</p>
+  </div>
+  <div class="inv-grid">
+    <div class="inv reveal">Flyover</div>
+    <div class="inv reveal">Tuesday</div>
+    <div class="inv reveal">Comeback Capital</div>
+    <div class="inv reveal">Knoll Ventures</div>
+    <div class="inv reveal">Amplify</div>
+    <div class="inv reveal">Service Provider Capital</div>
+    <div class="inv reveal">Clutch</div>
+    <div class="inv reveal">+ more</div>
+  </div>
+</div></section>
+
+<!-- FINAL CTA -->
+<section class="fcta"><div class="wrap">
+  <h2>See what financial control over AI actually looks like.</h2>
+  <p>Get a personalized walkthrough — or come build the future of FinOps with us.</p>
+  <div class="fcta-btns">
+    <a class="btn btn-primary" href="#">Get a Demo</a>
+    <a class="btn btn-ghost" href="#">See Open Positions</a>
+  </div>
+</div></section>
+
+<footer class="foot"><div class="wrap">The cost management platform for AI and hybrid infrastructure. · ©2026 Mavvrik. All rights reserved.</div></footer>
+
+<script>
+const obs=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4*60)+'ms';obs.observe(el)});
+</script>
+</body>
+</html>
